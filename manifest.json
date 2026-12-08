@@ -596,5 +596,6 @@
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/kartoons.png",
     "type": "anime",
     "disabled": false
-  }
+  },
+  {"display_name": "MissAV", "value": "missav", "version": "1.3", "icon": "[https://missav.live/img/favicon.png](https://missav.live/img/favicon.png)", "type": "global", "disabled": false}, {"display_name": "xHamster", "value": "xhamster", "version": "1.0", "icon": "[https://xhamster.com/favicon.ico](https://xhamster.com/favicon.ico)", "type": "global", "disabled": false}, {"display_name": "Pornhub", "value": "pornhub", "version": "1.0", "icon": "[https://www.pornhub.org/favicon.ico](https://www.pornhub.org/favicon.ico)", "type": "global", "disabled": false}
 ]
