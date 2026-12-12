@@ -596,5 +596,14 @@
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/kartoons.png",
     "type": "anime",
     "disabled": false
+  },
+  {
+    "display_name": "CNC",
+    "value": "cncverse",
+    "version": "1.7",
+    "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/cncverse.png",
+    "type": "global",
+    "disabled": false,
+    "hasSettings": true
   }
 ]
