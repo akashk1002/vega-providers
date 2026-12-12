@@ -28,7 +28,7 @@ export const getSettingsSchema = async function ({
 
   return [
     {
-      key: "cncverse_bridgeUrl",
+      key: "cncverse1_bridgeUrl",
       type: "text",
       label: "Bridge manifest URL",
       description:
@@ -37,14 +37,14 @@ export const getSettingsSchema = async function ({
       defaultValue: "",
     },
     {
-      key: "cncverse_connect",
+      key: "cncverse1_connect",
       type: "button",
       label: "Connect CNCVerse",
       description: 'Opens cncverse.dpdns.org. Tap "Save to Vega" there and the addon link is saved here automatically.',
       buttonLabel: "Open setup page",
     },
     {
-      key: "cncverse_hideCatalogs",
+      key: "cncverse1_hideCatalogs",
       type: "multiselect",
       label: "Hide catalogs",
       description:
@@ -53,7 +53,7 @@ export const getSettingsSchema = async function ({
       defaultValue: [],
     },
     {
-      key: "cncverse_lookupTitles",
+      key: "cncverse1_lookupTitles",
       type: "toggle",
       label: "Look up missing titles",
       description:
@@ -61,7 +61,7 @@ export const getSettingsSchema = async function ({
       defaultValue: true,
     },
     {
-      key: "cncverse_resolutions",
+      key: "cncverse1_resolutions",
       type: "multiselect",
       label: "Allowed resolutions",
       description:
@@ -70,7 +70,7 @@ export const getSettingsSchema = async function ({
       defaultValue: ["2160", "1080", "720"],
     },
     {
-      key: "cncverse_refresh",
+      key: "cncverse1_refresh",
       type: "button",
       label: "Clear cached bridge data",
       description: "Forget cached catalogs, titles and searches, then reload them on next use.",
@@ -81,10 +81,10 @@ export const getSettingsSchema = async function ({
 
 /** Settings keys are saved by the app; everything else under the prefix is cache. */
 const SETTING_KEYS = new Set([
-  "cncverse_bridgeUrl",
-  "cncverse_hideCatalogs",
-  "cncverse_lookupTitles",
-  "cncverse_resolutions",
+  "cncverse1_bridgeUrl",
+  "cncverse1_hideCatalogs",
+  "cncverse1_lookupTitles",
+  "cncverse1_resolutions",
 ]);
 
 export const onSettingsAction = async function ({
@@ -94,15 +94,15 @@ export const onSettingsAction = async function ({
   key: string;
   providerContext: ProviderContext;
 }) {
-  if (key === "cncverse_connect") {
+  if (key === "cncverse1_connect") {
     const url = await openSetupPage(providerContext);
     if (!url) throw new Error("CNCVerse: the addon link was not saved. Try again, or paste the manifest URL manually.");
     return;
   }
-  if (key !== "cncverse_refresh") return;
+  if (key !== "cncverse1_refresh") return;
   const keys = await providerContext.kvStore.keys();
   for (const name of keys) {
-    if (name.indexOf("cncverse_") !== 0 || SETTING_KEYS.has(name)) continue;
+    if (name.indexOf("cncverse1_") !== 0 || SETTING_KEYS.has(name)) continue;
     await providerContext.kvStore.delete(name);
   }
 };
