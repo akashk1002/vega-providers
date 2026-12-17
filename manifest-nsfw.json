@@ -1,8 +1,13 @@
 [
   {
+    "type": "source",
+    "name": "Zenda-Cross (NSFW)",
+    "disabled": true
+  },
+  {
     "display_name": "MissAV",
     "value": "missav",
-    "version": "1.3",
+    "version": "1.4",
     "icon": "https://missav.live/img/favicon.png",
     "type": "global",
     "disabled": false,
