@@ -24,14 +24,40 @@ jobs:
 
       - name: Merge upstream changes
         run: |
-          git remote add upstream https://github.com/Zenda-Cross/vega-providers.git
+          git remote add upstream https://github.com/Zenda-Cross/vega-providers.git 2>/dev/null || git remote set-url upstream https://github.com/Zenda-Cross/vega-providers.git
           git fetch upstream
-          git merge upstream/main --no-edit -X ours
+          git merge upstream/main --no-edit -X theirs
 
       - name: Setup Node.js and rebuild dist
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+
+      - name: Ensure cncverse1 manifest entry
+        run: |
+          node -e '
+            const fs = require("fs");
+            const file = "manifest.json";
+            const data = JSON.parse(fs.readFileSync(file, "utf8"));
+            const list = Array.isArray(data) ? data : data && Array.isArray(data.providers) ? data.providers : null;
+            if (!list) throw new Error("Expected array or { providers } in manifest.json");
+            if (!list.some((entry) => entry && entry.value === "cncverse1")) {
+              const cncverse1Entry = {
+                display_name: "CNC 4k",
+                value: "cncverse1",
+                version: "1.0",
+                icon: "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/cncverse.png",
+                type: "global",
+                disabled: false,
+                hasSettings: true,
+              };
+              const idx = list.findIndex((entry) => entry && entry.value === "cncverse");
+              if (idx !== -1) list.splice(idx + 1, 0, cncverse1Entry);
+              else list.push(cncverse1Entry);
+              fs.writeFileSync(file, JSON.stringify(data, null, 2) + "\n");
+              console.log("Restored cncverse1 entry in manifest.json");
+            }
+          '
 
       - name: Install dependencies and build
         run: |
