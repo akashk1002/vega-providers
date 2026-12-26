@@ -86,7 +86,7 @@
   {
     "display_name": "KatMoviesHd",
     "value": "katmovies",
-    "version": "1.41",
+    "version": "1.42",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/katmovies.png",
     "type": "global",
     "disabled": false,
@@ -181,7 +181,7 @@
     "version": "1.19",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/eonMovies.png",
     "type": "global",
-    "disabled": false,
+    "disabled": true,
     "hasSettings": true
   },
   {
@@ -196,10 +196,10 @@
   {
     "display_name": "KmMovies",
     "value": "kmMovies",
-    "version": "2.36",
+    "version": "2.37",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/kmMovies.png",
     "type": "global",
-    "disabled": true,
+    "disabled": false,
     "hasSettings": true
   },
   {
@@ -231,7 +231,7 @@
   {
     "display_name": "NetflixMirror",
     "value": "netflixMirror",
-    "version": "2.17",
+    "version": "2.18",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/netflixMirror.webp",
     "type": "global",
     "disabled": false,
@@ -240,7 +240,7 @@
   {
     "display_name": "PrimeMirror",
     "value": "primeMirror",
-    "version": "2.16",
+    "version": "2.17",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/primeMirror.webp",
     "type": "global",
     "disabled": false,
@@ -249,7 +249,7 @@
   {
     "display_name": "DisneyMirror",
     "value": "disneyMirror",
-    "version": "2.8",
+    "version": "2.9",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/disneyMirror.webp",
     "type": "global",
     "disabled": false,
@@ -299,7 +299,7 @@
   {
     "display_name": "MoviezWap",
     "value": "moviezwap",
-    "version": "1.4",
+    "version": "1.5",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/moviezwap.png",
     "type": "india",
     "disabled": false
@@ -389,7 +389,7 @@
   {
     "display_name": "TopMovies",
     "value": "topmovies",
-    "version": "1.20",
+    "version": "1.21",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/topmovies.png",
     "type": "india",
     "disabled": false,
@@ -466,7 +466,7 @@
   {
     "display_name": "AnimeSub+",
     "value": "animesub",
-    "version": "2.0",
+    "version": "2.1",
     "linkIdentity": {
       "titleField": "malId",
       "titlePrefix": "mal:",
@@ -498,7 +498,7 @@
   {
     "display_name": "AnimeSalt",
     "value": "animesalt",
-    "version": "1.4",
+    "version": "1.5",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/animesalt.png",
     "type": "anime",
     "disabled": false,
@@ -595,7 +595,7 @@
   {
     "display_name": "AniDream",
     "value": "aniDream",
-    "version": "1.7",
+    "version": "1.8",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/aniDream.png",
     "type": "anime",
     "disabled": false,
@@ -613,7 +613,7 @@
   {
     "display_name": "Kartoons2",
     "value": "kartoons2",
-    "version": "1.02",
+    "version": "1.03",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/kartoons.png",
     "type": "anime",
     "disabled": false
