@@ -7,7 +7,7 @@
   {
     "display_name": "VMovies",
     "value": "vega",
-    "version": "2.55",
+    "version": "2.57",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/vega.png",
     "type": "global",
     "disabled": false,
@@ -43,7 +43,7 @@
   {
     "display_name": "MoviesDrive",
     "value": "drive",
-    "version": "2.33",
+    "version": "2.35",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/drive.png",
     "type": "global",
     "disabled": false,
@@ -60,7 +60,7 @@
   {
     "display_name": "4khdHub",
     "value": "4khdhub",
-    "version": "2.23",
+    "version": "2.25",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/4khdhub.png",
     "type": "global",
     "disabled": false,
@@ -69,7 +69,7 @@
   {
     "display_name": "Cinewood",
     "value": "1cinevood",
-    "version": "1.40",
+    "version": "1.42",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/1cinevood.png",
     "type": "global",
     "disabled": false,
@@ -86,7 +86,7 @@
   {
     "display_name": "KatMoviesHd",
     "value": "katmovies",
-    "version": "1.43",
+    "version": "1.45",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/katmovies.png",
     "type": "global",
     "disabled": false,
@@ -95,7 +95,7 @@
   {
     "display_name": "MoviesMod",
     "value": "mod",
-    "version": "2.17",
+    "version": "2.20",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/mod.png",
     "type": "global",
     "disabled": false
@@ -103,7 +103,7 @@
   {
     "display_name": "UHDMovies",
     "value": "uhd",
-    "version": "2.5",
+    "version": "2.8",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/uhd.webp",
     "type": "global",
     "disabled": false
@@ -119,7 +119,7 @@
   {
     "display_name": "CinemaLuxe",
     "value": "cinemaLuxe",
-    "version": "1.21",
+    "version": "1.23",
     "icon": "",
     "type": "global",
     "disabled": true,
@@ -169,7 +169,7 @@
   {
     "display_name": "MKVDrama",
     "value": "mkvDrama",
-    "version": "1.74",
+    "version": "1.76",
     "icon": "",
     "type": "global",
     "disabled": true,
@@ -178,7 +178,7 @@
   {
     "display_name": "EonMovies",
     "value": "eonMovies",
-    "version": "1.19",
+    "version": "1.21",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/eonMovies.png",
     "type": "global",
     "disabled": true,
@@ -187,7 +187,7 @@
   {
     "display_name": "Movies4U",
     "value": "movies4u",
-    "version": "1.35",
+    "version": "1.37",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/movies4u.png",
     "type": "global",
     "disabled": false,
@@ -196,7 +196,7 @@
   {
     "display_name": "KmMovies",
     "value": "kmMovies",
-    "version": "2.38",
+    "version": "2.40",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/kmMovies.png",
     "type": "global",
     "disabled": false,
@@ -205,7 +205,7 @@
   {
     "display_name": "Zeefliz",
     "value": "zeefliz",
-    "version": "1.43",
+    "version": "1.45",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/zeefliz.jpg",
     "type": "global",
     "disabled": false,
@@ -214,7 +214,7 @@
   {
     "display_name": "KatMovieFix",
     "value": "katMovieFix",
-    "version": "1.18",
+    "version": "1.20",
     "icon": "",
     "type": "global",
     "disabled": true,
@@ -231,7 +231,7 @@
   {
     "display_name": "NetflixMirror",
     "value": "netflixMirror",
-    "version": "2.20",
+    "version": "2.21",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/netflixMirror.webp",
     "type": "global",
     "disabled": false,
@@ -240,7 +240,7 @@
   {
     "display_name": "PrimeMirror",
     "value": "primeMirror",
-    "version": "2.19",
+    "version": "2.20",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/primeMirror.webp",
     "type": "global",
     "disabled": false,
@@ -249,7 +249,7 @@
   {
     "display_name": "DisneyMirror",
     "value": "disneyMirror",
-    "version": "2.11",
+    "version": "2.12",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/disneyMirror.webp",
     "type": "global",
     "disabled": false,
@@ -258,7 +258,7 @@
   {
     "display_name": "HdHub4u",
     "value": "hdhub4u",
-    "version": "2.32",
+    "version": "2.34",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/hdhub4u.png",
     "type": "global",
     "disabled": false,
@@ -380,7 +380,7 @@
   {
     "display_name": "RogMovies",
     "value": "luxMovies",
-    "version": "2.39",
+    "version": "2.41",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/luxMovies.png",
     "type": "india",
     "disabled": false,
@@ -389,7 +389,7 @@
   {
     "display_name": "TopMovies",
     "value": "topmovies",
-    "version": "1.22",
+    "version": "1.24",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/topmovies.png",
     "type": "india",
     "disabled": false,
@@ -406,7 +406,7 @@
   {
     "display_name": "SkyMovieHD",
     "value": "skyMovieHD",
-    "version": "1.18",
+    "version": "1.20",
     "icon": "",
     "type": "global",
     "disabled": true,
@@ -415,7 +415,7 @@
   {
     "display_name": "Joya9tv",
     "value": "Joya9tv",
-    "version": "1.20",
+    "version": "1.22",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/Joya9tv.png",
     "type": "india",
     "disabled": true,
@@ -441,7 +441,7 @@
   {
     "display_name": "CineFreak",
     "value": "cinefreak",
-    "version": "1.100",
+    "version": "1.102",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/cinefreak.png",
     "type": "global",
     "hasSettings": true,
@@ -490,7 +490,7 @@
   {
     "display_name": "Castle TV",
     "value": "castle",
-    "version": "1.3",
+    "version": "1.5",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/castle.png",
     "type": "global",
     "disabled": false
@@ -516,7 +516,7 @@
   {
     "display_name": "MovieLinkBD",
     "value": "movielinkdb",
-    "version": "1.05",
+    "version": "1.07",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/movielinkdb.png",
     "type": "india",
     "disabled": false
@@ -568,7 +568,7 @@
   {
     "display_name": "Rareanimes",
     "value": "rareanimes",
-    "version": "1.3",
+    "version": "1.5",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/rareanimes.png",
     "type": "india",
     "disabled": false,
@@ -604,7 +604,7 @@
   {
     "display_name": "ExtraFlix",
     "value": "extraflix",
-    "version": "1.2",
+    "version": "1.4",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/extraflix.png",
     "type": "global",
     "disabled": false,
