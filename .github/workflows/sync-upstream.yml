@@ -26,12 +26,18 @@ jobs:
         run: |
           git remote add upstream https://github.com/Zenda-Cross/vega-providers.git 2>/dev/null || git remote set-url upstream https://github.com/Zenda-Cross/vega-providers.git
           git fetch upstream
-          git merge upstream/main --no-edit -X theirs
+          git merge upstream/main --no-commit --no-ff -X theirs
+          if [ -n "$(git status --porcelain .github/workflows/)" ]; then
+            echo "::warning::Upstream modified .github/workflows/; preserving existing workflow files so GITHUB_TOKEN can push."
+            git reset HEAD -- .github/workflows/
+            git checkout HEAD -- .github/workflows/
+            git clean -fd .github/workflows/
+          fi
 
       - name: Setup Node.js and rebuild dist
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Ensure cncverse1 manifest entry
         run: |
@@ -67,5 +73,7 @@ jobs:
       - name: Commit and push updated build
         run: |
           git add -A
-          git diff --cached --quiet || git commit -m "chore: sync upstream and rebuild dist"
+          if [ -f .git/MERGE_HEAD ] || ! git diff --cached --quiet; then
+            git commit -m "chore: sync upstream and rebuild dist"
+          fi
           git push origin main
