@@ -16,7 +16,7 @@
   {
     "display_name": "MultiStream",
     "value": "autoEmbed",
-    "version": "3.14",
+    "version": "3.16",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/autoEmbed.png",
     "type": "global",
     "disabled": false,
@@ -231,7 +231,7 @@
   {
     "display_name": "NetflixMirror",
     "value": "netflixMirror",
-    "version": "2.21",
+    "version": "2.22",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/netflixMirror.webp",
     "type": "global",
     "disabled": false,
@@ -240,7 +240,7 @@
   {
     "display_name": "PrimeMirror",
     "value": "primeMirror",
-    "version": "2.20",
+    "version": "2.21",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/primeMirror.webp",
     "type": "global",
     "disabled": false,
@@ -249,7 +249,7 @@
   {
     "display_name": "DisneyMirror",
     "value": "disneyMirror",
-    "version": "2.12",
+    "version": "2.13",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/disneyMirror.webp",
     "type": "global",
     "disabled": false,
@@ -550,7 +550,7 @@
   {
     "display_name": "1Flex",
     "value": "1flex",
-    "version": "1.1.4",
+    "version": "1.2.0",
     "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/1flex.png",
     "type": "global",
     "disabled": false
